@@ -49,7 +49,7 @@ All blogs are:
 ## 📌 Git Blogs
 
 1. **Git for Beginners**  
-   🔗 https://beginnersgit.hashnode.dev
+   🔗 https://beginnersgit.hashnode.dev/git-basics-for-beginners-what-why-how-to-get-started
 
 2. **Why Version Control Exists: The Pendrive Problem**  
    🔗 https://nishantkaushal.hashnode.dev/why-version-control-exists-the-pendrive-problem
